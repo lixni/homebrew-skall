@@ -1,9 +1,9 @@
 class Skall < Formula
   desc "Minimal Bash-first, token-disciplined coding agent harness"
   homepage "https://skall.dev/"
-  url "https://github.com/lixni/homebrew-skall/releases/download/v0.1.3/skall-0.1.3-macos-arm64.tar.gz"
-  version "0.1.3"
-  sha256 "d3e05051e8be61dd29541b9193cfe78fec864e58769acf740fde1d1ec1e38638"
+  url "https://github.com/lixni/homebrew-skall/releases/download/v0.1.4/skall-0.1.4-macos-arm64.tar.gz"
+  version "0.1.4"
+  sha256 "a56aecd0e043e51e39eceaebc27d72171f845039841b46ce3b553b0573cdbb81"
 
   depends_on arch: :arm64
   depends_on :macos
